@@ -1,0 +1,12 @@
+{
+    "name": "MiningPulse Prediction NFT",
+    "description": "Critical-threshold predictions with semantic proof (hash of results CSV).",
+    "file_hash_sha256": "demo_hash_value",
+    "model": "NaiveFallback + EntropyThreshold",
+    "attributes": [
+        {
+            "trait_type": "Anomaly Detected",
+            "value": false
+        }
+    ]
+}
